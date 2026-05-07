@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environment
+venv/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Config (contains API keys)
+config.yaml
+
+# Logs
+logs/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Encryption keys
+*.key

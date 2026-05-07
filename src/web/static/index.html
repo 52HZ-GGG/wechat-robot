@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>微信聊天机器人 - 仪表盘</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <header>
+        <h1>微信聊天机器人</h1>
+        <div class="header-controls">
+            <span id="ws-status" class="status-dot disconnected"></span>
+            <button id="btn-start" class="btn btn-green">启动</button>
+            <button id="btn-stop" class="btn btn-red" disabled>停止</button>
+        </div>
+    </header>
+
+    <main>
+        <!-- 状态卡片 -->
+        <section class="stats-grid">
+            <div class="stat-card">
+                <div class="stat-label">微信连接</div>
+                <div id="stat-wechat" class="stat-value">未连接</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-label">AI 引擎</div>
+                <div id="stat-ai" class="stat-value">未知</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-label">当前风格</div>
+                <div id="stat-style" class="stat-value">default</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-label">Token 用量</div>
+                <div id="stat-tokens" class="stat-value">0</div>
+            </div>
+        </section>
+
+        <div class="two-col">
+            <!-- 消息流 -->
+            <section class="panel">
+                <h2>实时消息</h2>
+                <div id="message-feed" class="feed"></div>
+            </section>
+
+            <!-- 控制面板 -->
+            <section class="panel">
+                <h2>控制面板</h2>
+
+                <div class="control-group">
+                    <h3>语言风格</h3>
+                    <select id="style-select"></select>
+                    <button id="btn-apply-style" class="btn btn-blue">应用</button>
+                </div>
+
+                <div class="control-group">
+                    <h3>操作</h3>
+                    <button id="btn-test-api" class="btn btn-orange">测试 API</button>
+                    <button id="btn-clear-ctx" class="btn btn-gray">清除上下文</button>
+                </div>
+
+                <div class="control-group">
+                    <h3>API 测试结果</h3>
+                    <div id="test-result" class="test-result">--</div>
+                </div>
+
+                <div class="control-group">
+                    <h3>安全状态</h3>
+                    <div id="security-status">
+                        <div>熔断器: <span id="sec-circuit">--</span></div>
+                        <div>限流令牌: <span id="sec-tokens">--</span></div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <script src="/static/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,28 @@
+# WeChat Automation (UI Automation, supports WeChat 4.x)
+wxauto
+
+# AI Engine
+httpx>=0.27.0
+openai>=1.0.0
+
+# Configuration
+pyyaml>=6.0
+cryptography>=42.0.0
+
+# Web Dashboard
+fastapi>=0.110.0
+uvicorn>=0.29.0
+websockets>=12.0
+
+# GUI
+PySide6>=6.7.0
+
+# Logging
+loguru>=0.7.0
+
+# Async
+anyio>=4.0.0
+
+# Testing
+pytest>=8.0.0
+pytest-asyncio>=0.23.0
